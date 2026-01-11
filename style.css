@@ -1,0 +1,67 @@
+/* 基础样式 */
+body {
+    font-family: Arial, sans-serif;
+    background: #16213e;
+    color: white;
+    overflow: hidden;
+}
+
+/* 提示信息 */
+.hint {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.key {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #4a6fa5;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+/* 幻灯片样式 */
+.step {
+    width: 800px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* 浏览器不支持时的提示 */
+.fallback-message {
+    display: none;
+    text-align: center;
+    padding: 100px;
+    font-size: 1.5em;
+}
+
+.impress-not-supported .fallback-message {
+    display: block;
+}
+
+/* 列表样式 */
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+li {
+    margin: 15px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+li:before {
+    content: "▶";
+    position: absolute;
+    left: 0;
+    color: #00dbde;
+}

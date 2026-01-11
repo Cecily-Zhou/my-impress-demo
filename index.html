@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个 Impress.js 演示</title>
+    
+    <!-- 引入 impress.js 样式 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/impress.js/0.5.3/impress.min.css">
+    
+    <!-- 引入我们自己的样式 -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 字体图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="impress-not-supported">
+    
+    <!-- 浏览器不支持时的提示 -->
+    <div class="fallback-message">
+        <p>你的浏览器不支持 impress.js，请使用 Chrome、Firefox 或 Safari。</p>
+    </div>
+    
+    <!-- 导航提示 -->
+    <div class="hint">
+        <p>使用 <span class="key">空格键</span> 或 <span class="key">方向键</span> 导航</p>
+    </div>
+    
+    <!-- 演示主体 -->
+    <div id="impress">
+        <!-- 第1页：封面 -->
+        <div class="step" data-x="0" data-y="0" data-scale="1">
+            <h1 style="font-size: 4em; color: #00dbde;">欢迎来到 Impress.js 世界</h1>
+            <p style="font-size: 2em;">创建一个令人印象深刻的演示</p>
+            <p style="margin-top: 50px;">按空格键继续</p>
+        </div>
+        
+        <!-- 第2页：向右移动 -->
+        <div class="step" data-x="1500" data-y="0" data-rotate="20">
+            <h2 style="font-size: 3em;">什么是 Impress.js？</h2>
+            <ul style="font-size: 1.5em; margin-top: 30px;">
+                <li>基于 CSS3 3D 变换的演示框架</li>
+                <li>类似 Prezi 的缩放和旋转效果</li>
+                <li>完全开源，可高度定制</li>
+            </ul>
+        </div>
+        
+        <!-- 第3页：向上移动 -->
+        <div class="step" data-x="1500" data-y="1000" data-rotate="-90">
+            <h2 style="font-size: 3em;">核心技术特性</h2>
+            <p style="font-size: 1.5em; margin-top: 30px;">
+                通过 data-x, data-y, data-rotate 控制位置和旋转
+            </p>
+        </div>
+        
+        <!-- 第4页：结束 -->
+        <div class="step" data-x="0" data-y="2000" data-scale="2">
+            <h1 style="font-size: 4em; color: #fc00ff;">感谢观看</h1>
+            <p style="font-size: 2em;">按 ESC 键查看全景</p>
+        </div>
+    </div>
+    
+    <!-- 引入 impress.js 库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/impress.js/0.5.3/impress.min.js"></script>
+    <script>
+        // 初始化 impress.js
+        impress().init();
+    </script>
+</body>
+</html>
